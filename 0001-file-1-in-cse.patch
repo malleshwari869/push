@@ -1,0 +1,26 @@
+From 74aa9eac0549a34c65926f011a701de65787feb9 Mon Sep 17 00:00:00 2001
+From: malleshwari <ramavathmahi57@gmail.com>
+Date: Sat, 2 Aug 2025 16:23:00 +0530
+Subject: [PATCH] file 1 in cse
+
+---
+ b.txt    | 2 ++
+ demo.txt | 0
+ 2 files changed, 2 insertions(+)
+ create mode 100644 b.txt
+ create mode 100644 demo.txt
+
+diff --git a/b.txt b/b.txt
+new file mode 100644
+index 0000000..f022363
+--- /dev/null
++++ b/b.txt
+@@ -0,0 +1,2 @@
++cse branch
++
+diff --git a/demo.txt b/demo.txt
+new file mode 100644
+index 0000000..e69de29
+-- 
+2.50.1.windows.1
+
